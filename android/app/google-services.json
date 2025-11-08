@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "422523861163",
+    "project_id": "crudnotesapp-741bb",
+    "storage_bucket": "crudnotesapp-741bb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:422523861163:android:fe2c2c9d1011f9f1319fee",
+        "android_client_info": {
+          "package_name": "com.example.crud_notes_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCyT4JgBQuPY0ISNlpApuXaVFdri9muS7A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
